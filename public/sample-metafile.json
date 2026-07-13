@@ -1,0 +1,23 @@
+{
+  "inputs": {
+    "src/main.tsx": { "bytes": 920, "imports": [{ "path": "src/app.tsx", "kind": "import-statement" }] },
+    "src/app.tsx": { "bytes": 8420, "imports": [{ "path": "node_modules/preact/dist/preact.module.js", "kind": "import-statement" }, { "path": "src/views/dashboard.tsx", "kind": "import-statement" }, { "path": "src/views/reports.tsx", "kind": "dynamic-import" }] },
+    "src/views/dashboard.tsx": { "bytes": 12800, "imports": [{ "path": "node_modules/d3-array/src/index.js", "kind": "import-statement" }, { "path": "node_modules/date-fns/format.js", "kind": "import-statement" }] },
+    "src/views/reports.tsx": { "bytes": 17600, "imports": [{ "path": "node_modules/date-fns/format.js", "kind": "import-statement" }, { "path": "node_modules/lodash-es/debounce.js", "kind": "import-statement" }] },
+    "src/components/data-grid.tsx": { "bytes": 14300, "imports": [{ "path": "node_modules/@tanstack/table-core/build/lib/index.mjs", "kind": "import-statement" }] },
+    "src/styles/index.css": { "bytes": 26900, "imports": [] },
+    "node_modules/preact/dist/preact.module.js": { "bytes": 11500, "imports": [] },
+    "node_modules/preact/hooks/dist/hooks.module.js": { "bytes": 8000, "imports": [{ "path": "node_modules/preact/dist/preact.module.js", "kind": "import-statement" }] },
+    "node_modules/d3-array/src/index.js": { "bytes": 32400, "imports": [] },
+    "node_modules/date-fns/format.js": { "bytes": 28600, "imports": [] },
+    "node_modules/lodash-es/debounce.js": { "bytes": 7100, "imports": [] },
+    "node_modules/@tanstack/table-core/build/lib/index.mjs": { "bytes": 68100, "imports": [] },
+    "node_modules/zod/v4/index.js": { "bytes": 49300, "imports": [] }
+  },
+  "outputs": {
+    "dist/assets/index-A7K2.js": { "bytes": 118900, "entryPoint": "src/main.tsx", "imports": [{ "path": "dist/assets/reports-C2F8.js", "kind": "dynamic-import" }], "inputs": { "src/main.tsx": { "bytesInOutput": 770 }, "src/app.tsx": { "bytesInOutput": 7060 }, "src/views/dashboard.tsx": { "bytesInOutput": 11150 }, "src/components/data-grid.tsx": { "bytesInOutput": 12100 }, "node_modules/preact/dist/preact.module.js": { "bytesInOutput": 10100 }, "node_modules/preact/hooks/dist/hooks.module.js": { "bytesInOutput": 7200 }, "node_modules/d3-array/src/index.js": { "bytesInOutput": 28200 }, "node_modules/@tanstack/table-core/build/lib/index.mjs": { "bytesInOutput": 42320 } } },
+    "dist/assets/reports-C2F8.js": { "bytes": 79200, "entryPoint": "src/views/reports.tsx", "imports": [], "inputs": { "src/views/reports.tsx": { "bytesInOutput": 15300 }, "node_modules/date-fns/format.js": { "bytesInOutput": 25200 }, "node_modules/lodash-es/debounce.js": { "bytesInOutput": 6400 }, "node_modules/zod/v4/index.js": { "bytesInOutput": 32300 } } },
+    "dist/assets/index-P8Q3.css": { "bytes": 26900, "inputs": { "src/styles/index.css": { "bytesInOutput": 26900 } } },
+    "dist/assets/vendor-date-B4D1.js": { "bytes": 25900, "imports": [], "inputs": { "node_modules/date-fns/format.js": { "bytesInOutput": 25900 } } }
+  }
+}

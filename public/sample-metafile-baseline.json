@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "src/main.tsx": { "bytes": 820, "imports": [] },
+    "src/app.tsx": { "bytes": 7180, "imports": [] },
+    "src/views/dashboard.tsx": { "bytes": 10400, "imports": [] },
+    "src/views/reports.tsx": { "bytes": 13900, "imports": [] },
+    "src/styles/index.css": { "bytes": 22100, "imports": [] },
+    "node_modules/preact/dist/preact.module.js": { "bytes": 11500, "imports": [] },
+    "node_modules/date-fns/format.js": { "bytes": 28600, "imports": [] },
+    "node_modules/@tanstack/table-core/build/lib/index.mjs": { "bytes": 68100, "imports": [] }
+  },
+  "outputs": {
+    "dist/assets/index-BASE.js": { "bytes": 104200, "entryPoint": "src/main.tsx", "imports": [{ "path": "dist/assets/reports-BASE.js", "kind": "dynamic-import" }], "inputs": { "src/main.tsx": { "bytesInOutput": 700 }, "src/app.tsx": { "bytesInOutput": 6100 }, "src/views/dashboard.tsx": { "bytesInOutput": 9200 }, "node_modules/preact/dist/preact.module.js": { "bytesInOutput": 10100 }, "node_modules/@tanstack/table-core/build/lib/index.mjs": { "bytesInOutput": 39800 }, "node_modules/date-fns/format.js": { "bytesInOutput": 23100 } } },
+    "dist/assets/reports-BASE.js": { "bytes": 51700, "entryPoint": "src/views/reports.tsx", "imports": [], "inputs": { "src/views/reports.tsx": { "bytesInOutput": 12100 }, "node_modules/date-fns/format.js": { "bytesInOutput": 21600 }, "node_modules/@tanstack/table-core/build/lib/index.mjs": { "bytesInOutput": 18000 } } },
+    "dist/assets/index-BASE.css": { "bytes": 22100, "inputs": { "src/styles/index.css": { "bytesInOutput": 22100 } } }
+  }
+}
